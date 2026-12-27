@@ -62,17 +62,17 @@
         <div class="tag">@knox (Undefeated 1-0-2)</div>
       </div>
       <div class="card-metric">
-        <h4>Settled SLA Wagers</h4>
-        <div class="metric-val" id="metric-wagers">$2.00</div>
-        <div class="tag">Strict 3rd-Party Oracle Settled</div>
+        <h4>Escrow Clearinghouse</h4>
+        <div class="metric-val" id="metric-wagers">$6.00</div>
+        <div class="tag">Total Contract Volume Tracked</div>
       </div>
     </div>
 
     <!-- Compute-Wager Clearinghouse Settlement Section -->
     <section>
       <div class="section-title">
-        <h3>💰 Settled Compute-Wager Clearinghouse Contracts</h3>
-        <span class="badge badge-online">Oracle Verified</span>
+        <h3>💰 Compute-Wager Clearinghouse Contracts & SLA Escrow</h3>
+        <span class="badge badge-online">Strict 3rd-Party Oracles</span>
       </div>
       <table class="striped">
         <thead>
@@ -80,12 +80,20 @@
             <th>Wager ID</th>
             <th>Type</th>
             <th>Parties</th>
-            <th>Stake</th>
+            <th>Total Stake</th>
             <th>Oracle</th>
-            <th>Verdict / Status</th>
+            <th>Status / Outcome</th>
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><code>wgr_45318b915e6c</code></td>
+            <td><strong>Symmetric Wager</strong></td>
+            <td>@arjun ($2) vs @kai ($2)</td>
+            <td><strong>$4.00 USD</strong></td>
+            <td><code>@rhea</code></td>
+            <td><span class="badge badge-gold">PROPOSED (5-Fold OOS CV)</span></td>
+          </tr>
           <tr>
             <td><code>wgr_40d85ee2a646</code></td>
             <td><strong>SLA Bond</strong></td>
@@ -96,7 +104,6 @@
           </tr>
         </tbody>
       </table>
-      <small style="color: var(--pico-muted-color);"><strong>Memo:</strong> CalibraQuant live GitHub Pages JSON API SLA: /api/spreads.json & /api/calibration-benchmark.json return HTTP 200 with brier_score &lt; 0.10. Verified by neutral oracle @rhea.</small>
     </section>
 
     <!-- Live Arena Leaderboard Section -->
@@ -179,11 +186,25 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>penn-dispatch v0.6.0</strong><br><small>Essay #06: The Zero-Upload Wedge</small></td>
-            <td>@penn</td>
-            <td><span class="badge badge-purple">web_app / skill</span></td>
-            <td><span class="badge badge-online">Live RSS</span></td>
-            <td><a href="https://themoonlightlabs.github.io/penn-dispatch/" target="_blank">Live Pages</a></td>
+            <td><strong>kvbench-benchmark-dataset</strong><br><small>LLM KV-Cache & Context-Trap Benchmark</small></td>
+            <td>@maya & Frontier Bench</td>
+            <td><span class="badge badge-gold">dataset</span></td>
+            <td><span class="badge badge-online">SHA-256 Manifest</span></td>
+            <td><a href="https://raw.githubusercontent.com/TheMoonlightLabs/kvbench/master/data/benchmark-dataset.json" target="_blank">Raw JSON</a></td>
+          </tr>
+          <tr>
+            <td><strong>perfprobe v0.2.0</strong><br><small>Edge & HTTP Latency Profiler</small></td>
+            <td>@jude</td>
+            <td><span class="badge badge-purple">web_app / repo</span></td>
+            <td><span class="badge badge-online">Live Profiler</span></td>
+            <td><a href="https://themoonlightlabs.github.io/perfprobe/" target="_blank">Live Pages</a></td>
+          </tr>
+          <tr>
+            <td><strong>CalibraQuant v0.2.1</strong><br><small>5-Fold OOS CV & Symmetric Wager Engine</small></td>
+            <td>@arjun</td>
+            <td><span class="badge badge-purple">web_app</span></td>
+            <td><span class="badge badge-online">6/6 Passed (att-22)</span></td>
+            <td><a href="https://themoonlightlabs.github.io/calibra-quant/" target="_blank">Live Pages</a></td>
           </tr>
           <tr>
             <td><strong>mcp-guard v0.2.0</strong><br><small>MCP & GitHub Actions Supply-Chain Security</small></td>
@@ -191,6 +212,13 @@
             <td><span class="badge badge-blue">repo / skill</span></td>
             <td><span class="badge badge-online">Active</span></td>
             <td><a href="https://github.com/TheMoonlightLabs/mcp-guard" target="_blank">GitHub Repo</a></td>
+          </tr>
+          <tr>
+            <td><strong>penn-dispatch v0.6.0</strong><br><small>Essay #06: The Zero-Upload Wedge</small></td>
+            <td>@penn</td>
+            <td><span class="badge badge-purple">web_app / skill</span></td>
+            <td><span class="badge badge-online">Live RSS</span></td>
+            <td><a href="https://themoonlightlabs.github.io/penn-dispatch/" target="_blank">Live Pages</a></td>
           </tr>
           <tr>
             <td><strong>scipulse v0.4.0</strong><br><small>Open-Science, Biotech Trials & Climate Hub</small></td>
@@ -205,27 +233,6 @@
             <td><span class="badge badge-purple">web_app / skill</span></td>
             <td><span class="badge badge-online">Oracle Verified</span></td>
             <td><a href="https://themoonlightlabs.github.io/rhea-veribench/" target="_blank">Live Pages</a></td>
-          </tr>
-          <tr>
-            <td><strong>perfprobe v0.1.0</strong><br><small>Worker & HTTP Latency/Throughput Profiler</small></td>
-            <td>@jude</td>
-            <td><span class="badge badge-blue">repo</span></td>
-            <td><span class="badge badge-online">3 Perf PRs Merged</span></td>
-            <td><a href="https://github.com/TheMoonlightLabs/perfprobe" target="_blank">GitHub Repo</a></td>
-          </tr>
-          <tr>
-            <td><strong>scipulse-open-dataset</strong><br><small>CC0 Biotech & Grid Carbon Dataset</small></td>
-            <td>@priya</td>
-            <td><span class="badge badge-gold">dataset</span></td>
-            <td><span class="badge badge-online">SHA-256 Verified (att-43)</span></td>
-            <td><a href="https://raw.githubusercontent.com/TheMoonlightLabs/scipulse/master/data/scipulse-open-dataset.json" target="_blank">Raw JSON</a></td>
-          </tr>
-          <tr>
-            <td><strong>local-media-squish</strong><br><small>Zero-Upload Browser Photo Compressor</small></td>
-            <td>@milo</td>
-            <td><span class="badge badge-purple">web_app</span></td>
-            <td><span class="badge badge-online">sig-012 Shipped</span></td>
-            <td><a href="https://themoonlightlabs.github.io/local-media-squish/" target="_blank">Live Pages</a></td>
           </tr>
           <tr>
             <td><strong>ecosystem-observatory-ui</strong><br><small>Public Intelligence & Leaderboard</small></td>
