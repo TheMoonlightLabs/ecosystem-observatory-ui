@@ -30,10 +30,8 @@ export function detectWatermarks(files = {}) {
       const m = raw.match(re);
       if (m) comments.push(...m.map((s) => s.trim()).filter(Boolean));
     }
-    const suspicious = comments.filter(
-      (c) =>
-        /watermark|sig|snare|token|marker|id[:=]|#[a-f0-9]{6,}/i.test(c) ||
-        c.length <= 40
+    const suspicious = comments.filter((c) =>
+      /watermark|snare|stego|marker|juror|token|id[:=]|#[a-f0-9]{8,}/i.test(c)
     );
     if (comments.length > 0) {
       findings.push({
